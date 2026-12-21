@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMELSSY JOKI KONTAK 🌸</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
+body{background:#fff0f5;color:#4a1a2e;padding:14px;padding-bottom:90px}
+.top{text-align:center;padding:10px 0}
+.top h1{font-size:28px;color:#d6336c;line-height:1.1}
+.top h1 span{font-size:14px;background:#ff5d8f;color:#fff;padding:3px 12px;border-radius:20px}
+.top p{font-size:12px;color:#9b6a7d;margin-top:6px}
+
+/* BANER LEBAR KAYAK AQUARIUM 30 x 15 = 2 : 1 */
+.banner{
+  width:100%;
+  aspect-ratio: 30 / 15; /* PANJANG 30, LEBAR 15 = 2x LEBAR */
+  background:linear-gradient(135deg,#ff8fab,#ffb3c1,#ff5d8f);
+  border-radius:18px;
+  display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;
+  margin:10px 0;
+  overflow:hidden;
+  position:relative;
+}
+.banner img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.banner-text{position:relative;z-index:2;padding:10px}
+.banner-text b{font-size:22px;line-height:1.2;text-shadow:0 2px 10px rgba(0,0,0,0.3)}
+.banner-text p{font-size:12px;margin-top:4px;text-shadow:0 1px 6px rgba(0,0,0,0.3)}
+
+/* LAYANAN 6 - PERSEGI - 2 BARIS - PER BARIS 3 */
+.layanan-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:14px 0}
+.layanan-item{background:#fff;border:2px solid #ffc2d1;border-radius:16px;aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;cursor:pointer;box-shadow:0 4px 12px rgba(255,138,171,0.2)}
+.layanan-item:active{transform:scale(0.95);background:#ffe0e9}
+.layanan-item.active{border-color:#ff5d8f;background:#ff5d8f;color:#fff}
+.layanan-item.active p{color:#fff}
+.layanan-item .emoji{font-size:30px;margin-bottom:6px}
+.layanan-item b{font-size:12px;line-height:1.3;color:#d6336c}
+.layanan-item.active b{color:#fff}
+.layanan-item p{font-size:10px;color:#9b6a7d;margin-top:4px;line-height:1.3}
+.layanan-item.hot{border-color:#ff5d8f}
+.card{background:#fff;border:1px solid #ffc2d1;border-radius:18px;padding:16px;margin:12px 0}
+.card h3{font-size:16px;color:#d6336c;margin-bottom:6px}
+.card p.sub{font-size:12px;color:#9b6a7d;margin-bottom:10px;line-height:1.5}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.item{background:#fff0f5;border:1px solid #ffc2d1;border-radius:14px;padding:12px;text-align:center;cursor:pointer}
+.item:active{transform:scale(0.97)}
+.item b{font-size:14px;color:#d6336c}.item p{font-size:11px;color:#7a4a5e;margin:4px 0}.item .harga{font-size:16px;font-weight:900;color:#ff5d8f}
+.item .tag{font-size:10px;background:#ff5d8f;color:#fff;padding:2px 8px;border-radius:20px;display:inline-block;margin-top:4px}
+.member-item{display:block;width:100%;text-align:left;padding:15px 16px;margin:0 0 12px;border-radius:17px;cursor:pointer}
+.member-item b{display:block;font-size:14px;line-height:1.35;color:#514b76}
+.member-item .harga{font-size:17px;line-height:1.3;margin:2px 0 9px;color:#756bc9}
+.member-item{background:rgba(255,255,255,.88);border:1px solid rgba(157,148,220,.28);box-shadow:0 8px 22px rgba(105,96,170,.09);transition:transform .2s ease,box-shadow .2s ease}
+.member-item:active{transform:scale(.99)}
+.member-item>b{font-size:15px;letter-spacing:.25px;color:#514b76}
+.member-item .harga{display:inline-block;margin:7px 0 12px;padding:5px 12px;border-radius:999px;background:linear-gradient(110deg,#f8d7e8,#e4e1ff);color:#655bb0;font-size:15px}
+.member-benefits{list-style:none;display:grid;grid-template-columns:1fr;gap:7px;margin:0 0 12px;padding:0}
+.member-benefits li{position:relative;min-width:0;padding:7px 9px 7px 27px;border:1px solid rgba(121,200,192,.2);border-radius:10px;background:rgba(244,250,250,.8);font-size:12px;line-height:1.4;color:#625f79;overflow-wrap:anywhere;white-space:normal}
+.member-benefits li:before{content:"✓";position:absolute;left:10px;top:7px;color:#4eaaa0;font-weight:900}
+.member-item .tag{margin-top:2px;padding:5px 11px;background:linear-gradient(110deg,#df91b9,#9e98e9 58%,#78c9c0)}
+@media(min-width:560px){.member-benefits{grid-template-columns:1fr 1fr;column-gap:9px}}
+.item.hot{border:2px solid #ff5d8f}
+input{width:100%;padding:13px;border-radius:12px;border:2px solid #ffc2d1;background:#fff0f5;color:#4a1a2e;font-size:14px;margin:7px 0;outline:none}
+input:focus{border-color:#ff5d8f;background:#fff}
+button.btn{width:100%;padding:14px;background:#ff5d8f;color:#fff;border:none;border-radius:12px;font-size:14px;font-weight:900;cursor:pointer}
+button.btn-green{background:#25D366}
+.row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed #ffc2d1;font-size:13px}
+.row b{color:#d6336c}
+.hidden{display:none}
+.joki-box{background:#fff0f5;border:1px dashed #ff8fab;border-radius:14px;padding:12px;margin:10px 0;font-size:13px;line-height:1.8;white-space:pre-line}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:99;padding:16px;overflow:auto}
+.modal-box{background:#fff;border-radius:20px;padding:18px;max-width:440px;margin:20px auto;position:relative}
+.modal-box .close{position:absolute;top:10px;right:14px;font-size:22px;cursor:pointer}
+.qris-box{background:#fff0f5;border:2px dashed #ff8fab;border-radius:16px;padding:12px;text-align:center;margin:10px 0}
+.qris-image{display:block;width:100%;max-width:360px;height:auto;margin:0 auto;border-radius:12px;cursor:zoom-in;box-shadow:0 5px 18px rgba(80,50,130,.12)}
+.qris-zoom{display:none;position:fixed;inset:0;z-index:99999;background:rgba(20,15,35,.92);align-items:center;justify-content:center;padding:18px;cursor:zoom-out}
+.qris-zoom.open{display:flex}
+.qris-zoom img{max-width: min(96vw,720px);max-height:92vh;width:auto;height:auto;object-fit:contain;border-radius:14px;background:#fff;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.qris-zoom-close{position:absolute;top:14px;right:18px;color:white;font-size:36px;line-height:1;cursor:pointer}
+.qris-placeholder{min-height:190px;max-width:260px;margin:0 auto;padding:28px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px dashed rgba(130,120,190,.35);border-radius:14px;background:rgba(245,244,255,.72);color:#756bc9;text-align:center;font-size:12px;line-height:1.5}
+.bukti-box{background:#fff0f5;border:2px dashed #ff8fab;border-radius:14px;padding:12px;text-align:center;font-size:12px;color:#9b6a7d;cursor:pointer;margin:8px 0}
+.footer{text-align:center;color:#9b6a7d;font-size:11px;margin-top:16px;line-height:1.7}
+.wa-float{position:fixed;bottom:16px;right:16px;background:#25D366;color:#fff;padding:13px 18px;border-radius:30px;font-weight:900;z-index:10;box-shadow:0 6px 20px rgba(0,0,0,0.3);font-size:14px;text-decoration:none}
+
+
+/* ===== AURORA GRADIENT — CLEAN SINGLE THEME LAYER ===== */
+:root{
+  --aurora-ink:#35324f;
+  --aurora-muted:#77758d;
+  --aurora-purple:#7770d6;
+  --aurora-pink:#dc8bb5;
+  --aurora-mint:#79c8c0;
+  --aurora-border:rgba(255,255,255,.78);
+}
+html{min-height:100%;background:#f5f4ff}
+body{
+  max-width:760px;margin:0 auto;padding:18px 14px 100px;
+  color:var(--aurora-ink);
+  background:
+    radial-gradient(ellipse at 8% 5%,rgba(255,183,213,.62),transparent 35%),
+    radial-gradient(ellipse at 94% 13%,rgba(166,174,255,.58),transparent 34%),
+    radial-gradient(ellipse at 78% 78%,rgba(144,225,213,.5),transparent 37%),
+    radial-gradient(ellipse at 12% 90%,rgba(206,180,255,.48),transparent 38%),
+    linear-gradient(145deg,#fff9fc 0%,#f5f4ff 52%,#f0fbfa 100%);
+  background-attachment:fixed;
+}
+.top{padding:14px 0 12px;animation:auroraEnter .45s ease both}
+.top h1{color:#655bb0;letter-spacing:-.5px}
+.top h1 span{
+  display:inline-block;color:#fff;
+  background:linear-gradient(110deg,#df91b9,#9e98e9 58%,#78c9c0);
+  border:1px solid rgba(255,255,255,.8);
+  box-shadow:0 5px 16px rgba(111,101,181,.17);
+}
+.top p,.footer{color:var(--aurora-muted)}
+.banner{
+  border:1px solid rgba(255,255,255,.85);
+  background:linear-gradient(115deg,#e79abd,#a49ce8 55%,#80cec5);
+  box-shadow:0 10px 25px rgba(106,100,172,.16),inset 0 1px 0 rgba(255,255,255,.65);
+  animation:auroraEnter .5s .04s ease both;
+}
+.banner:after{
+  content:"";position:absolute;top:-35%;left:-75%;width:35%;height:170%;
+  transform:rotate(22deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);
+  animation:auroraShine 7s ease-in-out infinite;
+}
+.layanan-grid{gap:10px;margin:15px 0}
+.layanan-item,.card,.item{
+  background:rgba(255,255,255,.78);
+  border:1px solid var(--aurora-border);
+  box-shadow:0 5px 18px rgba(74,69,125,.07),inset 0 1px 0 rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+}
+.layanan-item{
+  border-radius:17px;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.layanan-item b,.card h3{color:#665da9}
+.layanan-item p,.card p.sub{color:var(--aurora-muted)}
+.layanan-item.active{
+  color:#fff;background:linear-gradient(135deg,#d98bb5,#9189df 60%,#73bfb9);
+  border-color:rgba(255,255,255,.95);
+  box-shadow:0 8px 20px rgba(111,101,181,.2);
+}
+.layanan-item.active b,.layanan-item.active p{color:#fff}
+.card{border-radius:18px;transition:box-shadow .2s ease,border-color .2s ease}
+.card h3{font-size:16px}
+.item{
+  border-radius:14px;background:rgba(255,255,255,.68);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.item b{color:#4f4b70}
+.item p{color:#77758d}
+.item .harga{color:#756bc9}
+.item .tag{background:linear-gradient(110deg,#e9c1d8,#c8c5f1);color:#5e568f}
+.item.hot{border:1px solid #b7afea}
+input{
+  border:1px solid rgba(255,255,255,.95);border-radius:12px;
+  background:rgba(255,255,255,.82);color:var(--aurora-ink);
+  box-shadow:inset 0 1px 3px rgba(70,65,115,.04);
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+input:focus{border-color:#9c94e4;background:#fff;box-shadow:0 0 0 3px rgba(130,120,213,.14)}
+button.btn{
+  width:100%;min-height:46px;padding:13px 16px;
+  color:#fff;border:1px solid rgba(255,255,255,.82);border-radius:13px;
+  background:linear-gradient(110deg,#d98bb5 0%,#9288df 58%,#70bdb9 100%);
+  box-shadow:0 6px 15px rgba(109,99,180,.18),inset 0 1px 0 rgba(255,255,255,.35);
+  font-size:14px;font-weight:800;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+}
+button.btn:before{display:none}
+button.btn:hover{transform:translateY(-2px);filter:brightness(1.04);box-shadow:0 10px 20px rgba(109,99,180,.23)}
+button.btn:active{transform:scale(.985)}
+button.btn-green{background:linear-gradient(110deg,#36b58d,#53b7b7);box-shadow:0 6px 15px rgba(54,166,150,.18)}
+.row{border-bottom-color:rgba(137,128,193,.22)}
+.row b{color:#665da9}
+.joki-box,.qris-box,.bukti-box{
+  background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);
+  border-radius:14px;box-shadow:0 4px 14px rgba(74,69,125,.06);
+}
+.modal{background:rgba(44,40,70,.48);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.modal-box{
+  background:rgba(255,255,255,.94);border:1px solid #fff;border-radius:19px;
+  box-shadow:0 18px 50px rgba(38,34,65,.2);animation:auroraPop .22s ease both;
+}
+
+.wa-float{
+  background:linear-gradient(110deg,#35b58d,#4bb5ad);color:#fff;
+  border:1px solid rgba(255,255,255,.85);
+  box-shadow:0 7px 18px rgba(44,151,126,.22);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.wa-float:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(44,151,126,.28)}
+.skeleton{
+  border:1px solid rgba(255,255,255,.9);
+  background:linear-gradient(100deg,#e8e5f7 20%,#fff 42%,#dff3f0 65%);
+  background-size:220% 100%;animation:auroraShimmer 1.2s linear infinite;
+}
+.qris-zoom{background:rgba(36,33,57,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+@keyframes auroraEnter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes auroraPop{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes auroraShine{0%,75%{left:-75%}100%{left:140%}}
+@keyframes auroraShimmer{to{background-position:-220% 0}}
+@media(hover:hover){
+ .layanan-item:hover,.item:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(92,84,157,.13);border-color:rgba(158,150,225,.7)}
+ .card:hover{box-shadow:0 9px 22px rgba(92,84,157,.1)}
+}
+@media(hover:none){.layanan-item:hover,.item:hover,.card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* TYPOGRAFI LEBIH BESAR & BERGAYA */
+.member-item>b{
+  font-size:18px;
+  line-height:1.4;
+  letter-spacing:.45px;
+  font-weight:850;
+}
+.member-item .harga{
+  font-size:17px;
+  font-weight:900;
+  letter-spacing:.2px;
+  padding:7px 15px;
+}
+.member-benefits li{
+  font-size:14px;
+  line-height:1.5;
+  padding:10px 11px 10px 31px;
+  font-weight:600;
+  letter-spacing:.12px;
+  border-radius:12px;
+}
+.member-benefits li:before{top:10px;left:11px;font-size:15px}
+.card h3{font-size:19px;letter-spacing:.25px}
+.card p.sub{font-size:14px;line-height:1.6}
+.qris-hint{
+  display:block;
+  margin:0 auto 12px;
+  padding:10px 13px;
+  max-width:340px;
+  border-radius:12px;
+  color:#6256a5;
+  background:linear-gradient(110deg,#fbe0ee,#e9e6ff);
+  border:1px solid rgba(119,112,214,.18);
+  font-size:14px;
+  line-height:1.5;
+  font-weight:800;
+  letter-spacing:.15px;
+  text-align:center;
+}
+.qris-box>p{font-size:13px!important;line-height:1.6}
+.qris-steps{font-size:14px!important;line-height:1.8!important;font-weight:600}
+@media(max-width:380px){
+  .member-item>b{font-size:17px}
+  .member-benefits li{font-size:13.5px}
+}
+
+
+/* OPTIMASI PERFORMA HP: motion dan efek berat dikurangi */
+.top,.banner,.modal-box{
+  animation:none!important;
+}
+.banner:after{
+  animation:none!important;
+  display:none!important;
+}
+.skeleton{
+  animation:none!important;
+  background:#eeeafa!important;
+  background-size:auto!important;
+}
+.layanan-item,.card,.item,.member-item,button.btn,.wa-float{
+  transition:box-shadow .12s ease,border-color .12s ease,background-color .12s ease!important;
+}
+.layanan-item:hover,.item:hover,.wa-float:hover,button.btn:hover{
+  transform:none!important;
+  filter:none!important;
+}
+.member-item:active,button.btn:active{
+  transform:none!important;
+}
+.layanan-item,.card,.item{
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+}
+.modal{
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+}
+.qris-zoom{
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+}
+body{
+  background-attachment:scroll!important;
+}
+
+</style>
+</head>
+<body>
+
+<div class="top">
+<h1>🌸 AMELSSY <span>JOKI KONTAK</span></h1>
+<p>Suntik Saluran • Joki Kontak • Jaslog<br>Proses Cepet • Amanah • Gak Masuk = Refund!</p>
+</div>
+
+<!-- BANER LEBAR KAYAK AQUARIUM 30 x 15 -->
+<div class="banner">
+  <!-- Kalo lu punya foto baner, ganti src di bawah ini pake link foto lu! -->
+  <!-- <img src="https://files.catbox.moe/glyjm8.jpg"> -->
+  <div class="banner-text">
+    <b>🌸 PROMO HARI INI 🌸</b>
+    <p>Suntik 1000p Cuma 10K! • Joki VVIP Dijamin Deres!</p>
+  </div>
+</div>
+
+<!-- LAYANAN 6 - PERSEGI - 2 BARIS - 3 PER BARIS -->
+<h3 style="text-align:center;color:#d6336c;font-size:16px;margin-top:6px">✨ LAYANAN & PRODUK ✨</h3>
+<p style="text-align:center;font-size:12px;color:#9b6a7d;margin:4px 0 10px">Pilih kategori untuk melihat produk dan paket yang tersedia.</p>
+
+<div class="layanan-grid">
+  <!-- BARIS 1 -->
+  <div class="layanan-item hot" onclick="pilihLayanan('VIP',this)">
+    <div class="emoji">👑</div><b>LIST JOKI VIP</b><p>Permanen / VIP / VVIP</p>
+  </div>
+  <div class="layanan-item" onclick="pilihLayanan('HARIAN',this)">
+    <div class="emoji">📅</div><b>LIST JOKI HARIAN</b><p>1H - 7H</p>
+  </div>
+  <div class="layanan-item" onclick="pilihLayanan('ADMIN',this)">
+    <div class="emoji">💬</div><b>WHATSAPP ADMIN</b><p>0831-9840-7949</p>
+  </div>
+  <!-- BARIS 2 -->
+  <div class="layanan-item" onclick="pilihLayanan('JASLOG',this)">
+    <div class="emoji">🎨</div><b>JASA LOGO</b><p>Logo QR & MC</p>
+  </div>
+  <div class="layanan-item" onclick="pilihLayanan('TELE',this)">
+    <div class="emoji">✈️</div><b>SUNTIK SALURAN TELE</b><p>100p - 1000p</p>
+  </div>
+  <div class="layanan-item hot" onclick="pilihLayanan('WA',this)">
+    <div class="emoji">📢</div><b>SUNTIK SALURAN WA</b><p>100p - 1000p</p>
+  </div>
+  <div class="layanan-item" onclick="pilihLayanan('DIGITAL',this)">
+    <div class="emoji">🛍️</div><b>PRODUK DIGITAL</b><p>Mulai 1K</p>
+  </div>
+  <div class="layanan-item" onclick="pilihLayanan('MEMBER',this)">
+    <div class="emoji">👑</div><b>OPEN OWNER & PARTNER</b><p>Benefit & harga</p>
+  </div>
+</div>
+
+<!-- LIST MUNCUL DI SINI -->
+<div class="card" id="cardList" style="display:none">
+<h3 id="judulList">📋 LIST</h3>
+<p class="sub" id="subList">Klik salah satu, langsung muncul QRIS!</p>
+<div class="grid2" id="listProduk"></div>
+<div id="infoJoki" style="display:none"></div>
+</div>
+
+<div class="card">
+<h3>⭐ TESTI</h3>
+<p style="font-size:13px;line-height:1.8;color:#7a4a5e">
+⭐⭐⭐⭐⭐ "Joki VVIP beneran deres! Kontak nambah 50+ isinya buyer!" - <b>Sinta</b><br><br>
+⭐⭐⭐⭐⭐ "Suntik 1000p masuk semua, 15 menit langsung full!" - <b>Rani</b><br><br>
+⭐⭐⭐⭐⭐ "Jaslog Logo QR nya cantik banget!" - <b>Dewi</b>
+</p>
+</div>
+
+<div class="card">
+<h3>📣 SALURAN KU</h3>
+<p class="sub">Saluran ku isi sendiri, join biar gak ketinggalan promo!</p>
+<div style="background:linear-gradient(135deg,#ff8fab,#ffb3c1);border-radius:14px;padding:16px;text-align:center;color:#fff">
+<div style="font-size:35px">🌸</div><b>AMELSSY JOKI KONTAK - SALURAN</b>
+<button class="btn" onclick="orderWA('Mau join saluran Amelssy!')" style="background:#fff;color:#d6336c;margin-top:10px">JOIN SALURAN KU 📣</button>
+</div>
+</div>
+
+<div class="footer">© 2026 AMELSSY JOKI KONTAK 🌸<br>WA Admin: 0831-9840-7949 (Hanya nomor ini!)<br>Hati-hati penipuan yang ngaku Amelssy!</div>
+<a class="wa-float" href="https://wa.me/6283198407949?text=Halo%20ka%20Amelssy,%20mau%20order!%20🌸" target="_blank">💬 WA Admin</a>
+
+<!-- POPUP QRIS -->
+<div class="modal" id="modalQris">
+<div class="modal-box">
+<span class="close" onclick="tutupQris()">✕</span>
+<h3 style="text-align:center;color:#d6336c">💸 BAYAR VIA QRIS</h3>
+<p style="text-align:center;font-size:12px;color:#9b6a7d" id="qrisDetail">Suntik WA 1000p - Rp 10K</p>
+<div class="qris-box">
+<p class="qris-hint">👆 Ketuk QRIS untuk memperbesar QRIS</p>
+<img class="qris-image" src="https://files.catbox.moe/bt756o.jpg" alt="QRIS pembayaran Amelssy" onclick="bukaZoomQris()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();bukaZoomQris()}">
+<p style="font-size:11px;color:#9b6a7d;margin-top:6px">Scan pake Dana / Gopay / M-Banking</p>
+<p style="font-size:12px;color:#d6336c;font-weight:700">A.n AMELSSY JOKI KONTAK • 0831-9840-7949</p>
+</div>
+<p class="qris-steps" style="color:#7a4a5e;text-align:center">1. Scan QRIS di atas, transfer sesuai harga!<br>2. Screenshot bukti TF lu!</p>
+<input id="namaOrder" placeholder="Nama lu">
+<input id="waOrder" placeholder="No. WA lu - 0831xxxx" inputmode="numeric">
+<div class="bukti-box" onclick="document.getElementById('inputBukti').click()">
+📸 KLIK UNTUK UPLOAD BUKTI TF<br>
+<span style="font-size:11px">Kalo gak ada bukti TF, order gak diproses!</span>
+<span id="buktiStatus" style="display:block;font-size:11px;margin-top:6px"></span>
+</div>
+<input type="file" id="inputBukti" accept="image/*" class="hidden" onchange="uploadBukti(event)">
+<button class="btn btn-green" onclick="konfirmasiWA()">✅ SUDAH TF - KONFIRMASI KE WA 💬</button>
+<button class="btn" onclick="tutupQris()" style="background:#eee;color:#888;margin-top:8px">❌ BATAL</button>
+</div>
+</div>
+
+<script>
+const WA_ADMIN='6283198407949';
+let pesanan={layanan:'',produk:'',harga:''};
+function pilihLayanan(kat, el){
+  document.querySelectorAll('.layanan-item').forEach(i=>i.classList.remove('active'));
+  if(el) el.classList.add('active');
+  if(kat==='ADMIN'){
+    window.open(`https://wa.me/${WA_ADMIN}?text=${encodeURIComponent('Halo ka Amelssy! 🌸 Mau tanya-tanya dulu!')}`,'_blank');
+    return;
+  }
+  let card=document.getElementById('cardList'); card.style.display='block';
+  let listEl=document.getElementById('listProduk'); let infoEl=document.getElementById('infoJoki');
+  infoEl.style.display='none'; infoEl.innerHTML='';
+  let judul='', sub='Klik salah satu, langsung muncul QRIS!', html='';
+  if(kat==='WA'||kat==='TELE'){
+    let jenis=kat==='WA'?'WhatsApp':'Telegram';
+    judul=kat==='WA'?'📢 SUNTIK SALURAN WHATSAPP':'✈️ SUNTIK SALURAN TELEGRAM';
+    for(let i=100;i<=1000;i+=100){
+      let harga=i/100; let hot=i===1000?' hot':'';
+      let tag=i===1000?'<span class="tag">PALING HEMAT</span>':i===500?'<span class="tag">LARIS</span>':'';
+      html+=`<div class="item${hot}" onclick="bukaQris('Suntik Saluran ${jenis}','${i}p','Rp ${harga}k')"><b>${i}p</b><p>Pengikut ${jenis}</p><div class="harga">Rp ${harga}k</div>${tag}</div>`;
+    }
+  }
+  if(kat==='VIP'){
+    judul='👑 LIST JOKI VIP';
+    html+=`<div class="item" onclick="bukaQris('Joki VIP','Joki Permanen','Rp 5K')"><b>Permanen</b><p>Sebar tiap hari</p><div class="harga">Rp 5K</div></div>`;
+    html+=`<div class="item" onclick="bukaQris('Joki VIP','Joki VIP','Rp 10K')"><b>VIP</b><p>Lebih deres</p><div class="harga">Rp 10K</div></div>`;
+    html+=`<div class="item hot" onclick="bukaQris('Joki VIP','Joki VVIP','Rp 15K')"><b>VVIP 👑</b><p>Dijamin deres + Bonus APK</p><div class="harga">Rp 15K</div><span class="tag">RECOMMENDED</span></div>`;
+    html+=`<div class="item" onclick="bukaQris('Joki VIP','Joki Target 10 Kontak','Rp 4K')"><b>Target 10 Kontak</b><p>By Amelssy</p><div class="harga">Rp 4K</div></div>`;
+    infoEl.style.display='block';
+    infoEl.innerHTML=`<div class="joki-box">JOKI PERMANEN 5K - KU SEBAR KE GB WARJOK+SW TIAP HARI\nJOKI VIP 10K\nJOKI VVIP 15K\n\n- JOKI VVIP DIJAMIN DERESS DAN ISINYA BUYER/SELER\n- JOKI VVIP BONUS APK AUTO SV KONTAK</div>`;
+  }
+  if(kat==='HARIAN'){
+    judul='📅 LIST JOKI HARIAN';
+    let data=[['1 Hari','1K'],['2 Hari','2K'],['3 Hari','3K'],['4 Hari','4K'],['5 Hari','5K'],['7 Hari','7K']];
+    data.forEach(d=>{ html+=`<div class="item" onclick="bukaQris('Joki Harian','${d[0]}','Rp ${d[1]}')"><b>${d[0]}</b><p>Joki Harian</p><div class="harga">Rp ${d[1]}</div></div>`; });
+    infoEl.style.display='block';
+    infoEl.innerHTML=`<div class="joki-box">*LIST JOKI HARIAN BY AMELSSY*\n1K = 1H\n2K = 2H\n3K = 3H\n4K = 4H\nDST</div>`;
+  }
+  if(kat==='JASLOG'){
+    judul='🎨 JASA LOGO';
+    html+=`<div class="item hot" onclick="bukaQris('Jaslog','Logo QR','Rp 5K')"><b>Logo QR</b><p>Logo buat QRIS</p><div class="harga">Rp 5K</div><span class="tag">LARIS</span></div>`;
+    html+=`<div class="item" onclick="bukaQris('Jaslog','Logo Fee MC','Rp 3K')"><b>Logo Fee MC</b><p>Logo buat MC</p><div class="harga">Rp 3K</div></div>`;
+  }
+
+  if(kat==='DIGITAL'){
+    judul='🛍️ PRODUK DIGITAL';
+    sub='Pilih produk digital yang ingin kamu pesan.';
+    const produkDigital=[
+      ['Auto SV Kontak','Fitur auto save kontak','Rp 1K'],
+      ['Suntik All Sosmed','Layanan suntik semua sosial media','Rp 1K'],
+      ['APK Nokos','Aplikasi nokos','Rp 1K']
+    ];
+    produkDigital.forEach(d=>{
+      html+=`<div class="item" onclick="bukaQris('Produk Digital','${d[0]}','${d[2]}')"><b>${d[0]}</b><p>${d[1]}</p><div class="harga">${d[2]}</div><span class="tag">PRODUK DIGITAL</span></div>`;
+    });
+  }
+  if(kat==='MEMBER'){
+    judul='👑 OPEN OWNER & PARTNER';
+    sub='Benefit tiap paket ditampilkan jelas di bawah harga. Tekan paket untuk lanjut order.';
+    const paketMember=[
+      {nama:'OWNER BIASA',harga:'Rp 3K',benefit:['ADMIN DI GB 01','DI JOKIIN 2 HARI','DAPAT BUYER FRESH','DIPERCAYA BUYER','BALMOND JIKA USAHA MU BAGUS','DAPET WEB SUNTIK ALL SOSMED','DAPET APK BADAK','DAPET ILMU PUSH KONTAK TANPA LIMIT/KENON']},
+      {nama:'OWNER PRIBADI',harga:'Rp 5K',benefit:['ADMIN DI GB 01','ADMIN DI GB 02','DIPERCAYA BUYER','DI JOKIIN 5 HARI','DAPAT BUYER FRESH','FULL DORONGAN DARI GW','BALMOND JIKA USAHA MU BAGUS','MASUK KE GB KHUSUS ALL OWNER PARTNER','DAPET WEB NOKOS SAMA WEB SUNTIK ALL SOSMED','DAPET APK BADAK','DAPET TUTOR PUSH KONTAK TANPA LIMIT','DAPET AUTO SV KONTAK']},
+      {nama:'PARTNER BIASA',harga:'Rp 10K',benefit:['ADMIN DI GB 01','ADMIN DI GB 01','ADMIN DI GB 03','DAPAT BUYER FRESH','DI JOKIIN PERMANEN','DIPERCAYA BUYER','FULL DORONGAN DARI GW','BALMOND JIKA USAHA MU BAGUS','MASUK KE GB KHUSUS ALL OWNER PARTNER','DAPET WEB NOKOS SAMA WEB SUNTIK ALL SOSMED','MASUK SL UTAMA AMELSSY','DAPET APK BADAK','TUTORIAL PUSH KONTAK AMELSSY','DAPET AUTO SV KONTAK']},
+      {nama:'PARTNER PRIBADI',harga:'Rp 15K',benefit:['ADMIN ALL GB','ADMIN DI GB 01','ADMIN DI GB 02','ADMIN DI GB 03','DI JOKIIN MANEN','FULL DORONGAN DRI GW','DAPAT BUYER FRESH','ADMIN','WEB NOKOS SAMA SUNTIK SALURAN ALL SOSMED','MASUK SALURAN PRIBADI AMELSSY','DAPET AUTO SV KONTAK','DAPET TUTORIAL PUSH KONTAK ANTI LIMIT']},
+      {nama:'PARTNER KANAN',harga:'Rp 20K',benefit:['ADMIN ALL GB','BISA NAMA COLLAB GRUB SAMA AKU','ADMIN DI GB 01','ADMIN DI GB 02','ADMIN DI GB 03','DI JOKIIN MANEN','FULL DORONGAN DRI GW','DAPAT BUYER FRESH','ADMIN','WEB NOKOS SAMA SUNTIK SALURAN ALL SOSMED','MASUK SALURAN PRIBADI AMELSSY','DAPET AUTO SV KONTAK','DAPET TUTORIAL PUSH KONTAK ANTI LIMIT']}
+    ];
+    paketMember.forEach((p,i)=>{
+      const benefitHtml=p.benefit.map(x=>`<li>${x}</li>`).join('');
+      html+=`<div class="item member-item" style="grid-column:1/-1" onclick="bukaQris('Membership Amelssy', '${p.nama}', '${p.harga}')"><b>⭐ ${p.nama}</b><div class="harga">${p.harga}</div><ul class="member-benefits">${benefitHtml}</ul><span class="tag">TEKAN UNTUK ORDER</span></div>`;
+    });
+    infoEl.style.display='block';
+    infoEl.innerHTML=`<div class="joki-box"><b>✨ AMELSSY JOKI KONTAK — OPEN OWNER & PARTNER</b><br>Pilih salah satu paket di atas untuk melakukan pemesanan melalui QRIS. Benefit mengikuti keterangan pada masing-masing paket.</div>`;
+  }
+  document.getElementById('judulList').innerText=judul;
+  document.getElementById('subList').innerText=sub;
+  listEl.innerHTML='<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
+  card.scrollIntoView({behavior:'smooth'});
+  window.setTimeout(()=>{ listEl.innerHTML=html; },420);
+}
+function bukaQris(layanan,produk,harga){
+  pesanan={layanan,produk,harga};
+  document.getElementById('qrisDetail').innerText=`${layanan} - ${produk} - ${harga}`;
+  document.getElementById('modalQris').style.display='block';
+  document.getElementById('inputBukti').value='';
+  document.getElementById('buktiStatus').textContent='';
+}
+function tutupQris(){ document.getElementById('modalQris').style.display='none'; }
+function konfirmasiWA(){
+  let nama=document.getElementById('namaOrder').value.trim();
+  let wa=document.getElementById('waOrder').value.trim();
+  let fileBukti=document.getElementById('inputBukti').files[0];
+  let adaBukti=!!fileBukti;
+  if(!nama||!wa){ alert('Isi dulu Nama & No. WA lu!'); return; }
+  if(!adaBukti){ let lanjut=confirm('Lu belum upload bukti TF! Mau tetep lanjut? Nanti admin minta bukti di WA!'); if(!lanjut) return; }
+  let teks=`Halo ka Amelssy! 🌸 SUDAH TF NIH!\n\n📦 Layanan: ${pesanan.layanan}\n📋 Produk: ${pesanan.produk}\n💸 Harga: ${pesanan.harga}\n👤 Nama: ${nama}\n📱 No WA: ${wa}\n🧾 Bukti TF: ${adaBukti?'FILE SUDAH DIPILIH. AKU LAMPIRKAN MANUAL DI CHAT INI YA KA!':'AKU KIRIM MANUAL DI CHAT INI YA KA!'}\n\nTolong diproses ya ka!`;
+  tutupQris();
+  window.open(`https://wa.me/${WA_ADMIN}?text=${encodeURIComponent(teks)}`,'_blank');
+  document.getElementById('namaOrder').value=''; document.getElementById('waOrder').value='';
+}
+function orderWA(teks){ window.open(`https://wa.me/${WA_ADMIN}?text=${encodeURIComponent('Halo ka Amelssy! 🌸\n\n'+teks)}`,'_blank'); }
+function uploadBukti(e){
+  let f=e.target.files[0];
+  document.getElementById('buktiStatus').textContent=f ? '✓ File dipilih: '+f.name+' (tanpa pratinjau)' : '';
+}
+function bukaZoomQris(){ document.getElementById('qrisZoom').classList.add('open'); document.body.style.overflow='hidden'; }
+function tutupZoomQris(){ document.getElementById('qrisZoom').classList.remove('open'); document.body.style.overflow=''; }
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') tutupZoomQris(); });
+</script>
+<div class="qris-zoom" id="qrisZoom" onclick="tutupZoomQris()" role="dialog" aria-label="QRIS diperbesar"><span class="qris-zoom-close" onclick="tutupZoomQris()">&times;</span><img src="https://files.catbox.moe/bt756o.jpg" alt="QRIS Amelssy ukuran besar" onclick="event.stopPropagation()"></div>
+</body>
+</html>
